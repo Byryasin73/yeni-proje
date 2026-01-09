@@ -1,0 +1,9 @@
+C:\Users\Simge Bilgisayar\Downloads\dofadmintools-bfl\BLAdminTools\obj\Release\BLAdminTools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Simge Bilgisayar\Downloads\dofadmintools-bfl\BLAdminTools\obj\Release\BLAdminTools.AssemblyInfoInputs.cache
+C:\Users\Simge Bilgisayar\Downloads\dofadmintools-bfl\BLAdminTools\obj\Release\BLAdminTools.AssemblyInfo.cs
+C:\Users\Simge Bilgisayar\Downloads\dofadmintools-bfl\BLAdminTools\obj\Release\BLAdminTools.csproj.CoreCompileInputs.cache
+C:\Users\Simge Bilgisayar\Downloads\dofadmintools-bfl\BLAdminTools\obj\Release\BLAdminTools.csproj.AssemblyReference.cache
+C:\Users\Simge Bilgisayar\Downloads\dofadmintools-bfl\BLAdminTools\bin\Release\DoFAdminTools\bin\Win64_Shipping_Server\DoFAdminTools.dll
+C:\Users\Simge Bilgisayar\Downloads\dofadmintools-bfl\BLAdminTools\obj\Release\DoFAdminTools.dll
+C:\Users\Simge Bilgisayar\Downloads\dofadmintools-bfl\BLAdminTools\obj\Release\refint\DoFAdminTools.dll
+C:\Users\Simge Bilgisayar\Downloads\dofadmintools-bfl\BLAdminTools\obj\Release\ref\DoFAdminTools.dll
